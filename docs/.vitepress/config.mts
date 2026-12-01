@@ -28,7 +28,7 @@ export default defineConfig({
       { text: 'Start here', link: '/start/' },
       { text: 'Learn', link: '/learn/ai-fundamentals' },
       { text: 'Training', link: '/training/ai-sprint' },
-      { text: 'My training link', link: '/training/your-link' },
+      { text: 'My training link', link: '/ai-training' },
       { text: 'Handbook', link: '/handbook/ai-and-data-rules' },
     ],
 
@@ -64,7 +64,7 @@ export default defineConfig({
         items: [
           { text: '3-day AI sprint', link: '/training/ai-sprint' },
           { text: 'Timetable stack challenge', link: '/training/timetable-challenge' },
-          { text: 'Find your training link', link: '/training/your-link' },
+          { text: 'Find your training link', link: '/ai-training' },
         ],
       },
       {
