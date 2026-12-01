@@ -321,3 +321,75 @@
 .vp-doc .bh-journey {
   padding-bottom: 32px;
 }
+
+/* Find your training link */
+.bh-links {
+  margin: 24px 0 32px;
+}
+.bh-links__label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.bh-links__search {
+  width: 100%;
+  padding: 14px 18px;
+  font: inherit;
+  font-size: 19px;
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-bg);
+  border: 2px solid var(--bh-ink);
+  border-radius: 12px;
+}
+.bh-links__search:focus-visible,
+.bh-links__retry:focus-visible {
+  outline: 3px solid var(--bh-marigold);
+  outline-offset: 2px;
+}
+.bh-links__search:disabled {
+  opacity: 0.6;
+}
+.bh-links__status {
+  margin: 10px 0 0;
+  font-size: 15px;
+  color: var(--vp-c-text-2);
+}
+.bh-links__retry {
+  margin-left: 6px;
+  font: inherit;
+  font-weight: 700;
+  color: var(--bh-ink);
+  text-decoration: underline;
+}
+.vp-doc .bh-links__list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  border-top: 3px solid var(--bh-ink);
+}
+.vp-doc .bh-links__row {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--bh-rule);
+}
+.bh-links__name {
+  flex: 1;
+  min-width: 0;
+  font-size: 18px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.bh-links__team {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--vp-c-text-2);
+}
+.bh-links__go {
+  padding: 8px 20px;
+  font-size: 15px;
+}

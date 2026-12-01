@@ -25,6 +25,7 @@ Edit any `.md` file in `docs/` and the preview updates as you save.
 | The home page greeting and buttons | Top of `docs/index.md` |
 | The sidebar and top menu | `docs/.vitepress/config.mts` |
 | Colours and fonts | `docs/.vitepress/theme/custom.css` |
+| The sheet behind "Find your training link" | `sheetId:` at the top of `docs/ai-training.md` |
 | Any page's text | The matching `.md` file in `docs/` |
 
 ## Add a new page
