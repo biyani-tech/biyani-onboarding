@@ -12,20 +12,22 @@ sheetId: 1mp6fW4OjrjBLXPxk4S1r-_2uymCN-plsSbtvnM05kuk
 
 Everyone on the team has their own link to the AI training workshop. Find yours here and start.
 
+::: warning ⚠️ Open only your own link
+Each link belongs to one person. Use yours, not a teammate's.
+
+The list has both **full-time staff and interns**, and some people share the same name. Before you click **Start**, check the **team** and the **Intern / Full-time** tag on the card.
+:::
+
 <div class="vp-raw">
   <TrainingLinks />
 </div>
 
 ## How to use this page
 
-1. **Type your name** in the search box. You can also type your team to see everyone in it.
-2. **Find your row.** Check the name and team are yours.
+1. **Type your name** in the search box. You can also tap a team, or **Full-time** / **Interns**, to shorten the list.
+2. **Find your card.** Check the name, the team and the Intern / Full-time tag are yours. A card marked "Shared name" means someone else has the same name: look twice.
 3. **Click Start.** Your workshop opens in a new tab. If only one name is left, you can just press Enter.
 4. **Bookmark the workshop tab**, so you can come back to it without searching again.
-
-::: warning Open only your own link
-Each link belongs to one person. Use yours, not a teammate's.
-:::
 
 ## About the workshop
 
@@ -39,6 +41,6 @@ Each link belongs to one person. Use yours, not a teammate's.
 | Problem | What to do |
 | --- | --- |
 | Your name is not on the list | Ask your trainer to add you. The list comes from a sheet the trainer keeps, so you appear here as soon as you are added |
-| Two people have a similar name | Check the team shown next to the name |
+| Two people have the same name | Check the team and the Intern / Full-time tag on each card. Still not sure? Ask your trainer before opening either |
 | The list does not load | Check your internet connection and click **Try again** |
 | The workshop does not open | Try once more on the office network, then tell your trainer |
