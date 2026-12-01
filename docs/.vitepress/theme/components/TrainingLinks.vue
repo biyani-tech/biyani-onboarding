@@ -10,7 +10,6 @@ interface Person {
   team: string
   link: string
   intern: boolean
-  initials: string
   hue: number
   twin: boolean
   haystack: string
@@ -89,7 +88,6 @@ function toPeople(data: any): Person[] {
         team,
         link,
         intern,
-        initials: name.slice(0, 1).toUpperCase(),
         hue: hueOf(team.toLowerCase()),
         twin: false,
         haystack: `${name} ${team} ${intern ? 'intern' : 'full-time'}`.toLowerCase(),
@@ -236,7 +234,6 @@ onMounted(load)
         :class="['bh-card', { 'bh-card--only': only }]"
         :style="{ '--hue': p.hue }"
       >
-        <span class="bh-card__avatar" aria-hidden="true">{{ p.initials }}</span>
         <span class="bh-card__body">
           <span class="bh-card__name">
             <template v-for="(piece, i) in pieces(p.name)" :key="i">
@@ -244,13 +241,10 @@ onMounted(load)
               <template v-else>{{ piece.text }}</template>
             </template>
           </span>
-          <span class="bh-card__tags">
-            <span class="bh-tag bh-tag--team">{{ p.team }}</span>
-            <span :class="['bh-tag', p.intern ? 'bh-tag--intern' : 'bh-tag--staff']">
-              {{ p.intern ? 'Intern' : 'Full-time' }}
-            </span>
+          <span class="bh-card__meta">
+            <span class="bh-card__dot" />{{ p.team }} · <span :class="['bh-card__role', { 'bh-card__intern': p.intern }]">{{ p.intern ? 'Intern' : 'Full-time' }}</span>
           </span>
-          <span v-if="p.twin" class="bh-card__twin">⚠️ Shared name. Check team and role.</span>
+          <span v-if="p.twin" class="bh-card__twin">⚠️ Shared name</span>
         </span>
         <a class="bh-card__go no-icon" :href="p.link" target="_blank" rel="noopener">
           Start<span class="visually-hidden"> training for {{ p.name }}, {{ p.team }}, {{ p.intern ? 'intern' : 'full-time' }}</span>
